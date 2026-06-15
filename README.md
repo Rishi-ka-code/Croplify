@@ -1,11 +1,11 @@
-# 🌿 Croplify — AI Crop Disease Detection
+ 🌿 Croplify — AI Crop Disease Detection
 
 > AI-powered crop disease classification with treatment recommendations, built with EfficientNetB0, FastAPI, and React PWA.
 
 
 ---
 
-## Architecture
+ Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -28,7 +28,7 @@
 
 ---
 
-## Quick Start
+ Quick Start
 
 ```bash
 # 1. Clone and enter the project
@@ -45,7 +45,7 @@ docker-compose up --build
 
 ---
 
-## Train Your Own Model (Kaggle)
+ Train Your Own Model (Kaggle)
 
 1. Go to [kaggle.com/code](https://kaggle.com/code) → New Notebook
 2. Add the PlantVillage dataset
@@ -57,9 +57,8 @@ docker-compose up --build
 
 ---
 
-## API Reference
-
-### `POST /predict`
+ API Reference
+`POST /predict`
 Upload a leaf image for disease detection.
 
 ```bash
