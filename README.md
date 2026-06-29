@@ -57,7 +57,7 @@ docker-compose up --build
 
 ---
 
- API Reference
+## API Reference
 `POST /predict`
 Upload a leaf image for disease detection.
 
