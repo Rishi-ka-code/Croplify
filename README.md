@@ -1,6 +1,6 @@
  🌿 Croplify — AI Crop Disease Detection
 
-> AI-powered crop disease classification with treatment recommendations, built with EfficientNetB0, FastAPI, and React PWA.
+> AI-powered crop disease classification with treatment recommendations, built with EfficientNetB0, FastAPI, and React PWA
 
 
 ---
