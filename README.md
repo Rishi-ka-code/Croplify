@@ -5,7 +5,7 @@
 
 ---
 
- Architecture
+ Architecture- The entire system works like this
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
